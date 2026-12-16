@@ -1,0 +1,15 @@
+{
+  "unit": "kg",
+  "days": [
+    {
+      "name": "Día 1",
+      "sub": "Ejemplo: glúteo y femoral",
+      "wu": [["Caminadora", "5 min"], ["Puente de glúteo", "2 × 15"]],
+      "cd": [["Estiramiento de isquiotibiales", "2 × 30 s"]],
+      "ex": [
+        {"name": "Hip thrust", "sets": 3, "lo": 8, "hi": 12, "rir": "1–2", "inc": 5, "tip": ""},
+        {"name": "Peso muerto rumano", "sets": 3, "lo": 8, "hi": 12, "rir": "2", "inc": 2.5, "tip": ""}
+      ]
+    }
+  ]
+}
